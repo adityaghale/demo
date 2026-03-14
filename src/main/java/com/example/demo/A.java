@@ -1,4 +1,5 @@
 package com.example.demo;
 
-public class A {
+public class A { 
+  int x=10;
 }
